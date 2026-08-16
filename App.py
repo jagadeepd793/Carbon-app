@@ -526,9 +526,9 @@ def show_landing(baselines, all_events):
         "Compare the carbon footprint of event scenarios before you commit to a venue."
     )
     st.markdown(
-        "Built for **Stonehouse Marketing** — model domestic and international "
-        "events against real travel, accommodation, and catering data, and see "
-        "the CO2e impact before a venue is booked."
+        "Model domestic and international events against real travel, "
+        "accommodation, and catering data, and see the CO2e impact before "
+        "a venue is booked."
     )
 
     st.write("")
@@ -600,8 +600,8 @@ def main():
 
     st.title("Event Carbon Footprint Estimator")
     st.caption(
-        "Stonehouse Marketing — compare the carbon footprint of event scenarios "
-        "before committing to a venue."
+        "Compare the carbon footprint of event scenarios before committing "
+        "to a venue."
     )
     st.write("")
 
